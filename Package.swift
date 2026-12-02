@@ -23,8 +23,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "iLOQMobileSDKBinary",
-            url: "https://repository.iloq.com:8444/repository/iLOQ_mobile_sdk_public/com/iloq/ios/iLOQMobileSDK/3.5.2290/iLOQMobileSDK-3.5.2290.zip",
-            checksum: "49d22703831dc28c0da98641ef0fa77a3fb3984b6f4d4a62cc12b24a093068d3"),
+            url: "https://repository.iloq.com:8444/repository/iLOQ_mobile_sdk_public/com/iloq/ios/iLOQMobileSDK/3.7.2339/iLOQMobileSDK-3.7.2339.zip",
+            checksum: "30a857ce9f6b4055df37ea683d7733a98c3091ec34c98f43385fd688e8e2ded3"),
         .binaryTarget(
             name: "iLOQLockCommunicationSDKBinary",
             url: "https://repository.iloq.com:8444/repository/iLOQ_mobile_sdk_public/com/iloq/ios/iLOQLockCommunicationSDK/1.7.457/iLOQLockCommunicationSDK-1.7.457.zip",
